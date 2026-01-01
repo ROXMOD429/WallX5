@@ -1,0 +1,97 @@
+body{
+  margin:0;
+  font-family:'Poppins',sans-serif;
+  background:#0b0f14;
+  color:#fff;
+}
+
+header{
+  position:sticky;
+  top:0;
+  z-index:100;
+  background:linear-gradient(90deg,#7c3aed,#22d3ee);
+  padding:15px 25px;
+  font-size:26px;
+  font-weight:bold;
+  box-shadow:0 4px 15px rgba(0,0,0,.6);
+}
+
+.gallery{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(250px,1fr));
+  gap:20px;
+  padding:25px;
+}
+
+.card{
+  background:#121826;
+  border-radius:18px;
+  overflow:hidden;
+  box-shadow:0 8px 20px rgba(0,0,0,.6);
+  transition:.3s;
+}
+
+.card:hover{
+  transform:translateY(-6px);
+}
+
+.card img{
+  width:100%;
+  height:200px;
+  object-fit:cover;
+}
+
+.info{
+  padding:10px 15px;
+  font-size:14px;
+  opacity:.9;
+}
+
+.ad-box{
+  margin:10px;
+  padding:20px;
+  border-radius:14px;
+  background:linear-gradient(270deg,#ff0080,#7c3aed,#22d3ee);
+  background-size:400% 400%;
+  animation:adMove 6s ease infinite;
+  text-align:center;
+  font-weight:bold;
+  color:white;
+}
+
+@keyframes adMove{
+  0%{background-position:0% 50%}
+  50%{background-position:100% 50%}
+  100%{background-position:0% 50%}
+}
+
+.actions{
+  display:flex;
+  justify-content:space-between;
+  padding:15px;
+}
+
+.actions button{
+  flex:1;
+  margin:0 5px;
+  border:none;
+  border-radius:10px;
+  padding:10px;
+  font-weight:bold;
+  cursor:pointer;
+}
+
+.download{
+  background:#22c55e;
+  color:#000;
+}
+
+.like{
+  background:#7c3aed;
+  color:#fff;
+}
+
+.comment{
+  background:#22d3ee;
+  color:#000;
+}
